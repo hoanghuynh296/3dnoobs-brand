@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.0.1] - 2026-12-08
+
+### Từ Semi (@semi/ui v1.9.1; brand.json không đổi lựa chọn nào)
+- Dựng lại trên Semi 1.9.1 (trước là 1.0.0); `semi` range `>=1.0.0 <2.0.0` -> `>=1.9.0 <2.0.0`. Không đổi màu, font hay giá trị CSS nào.
+- `AGENTS.brand.md` rút gọn dưới 2.500 ký tự: chỉ còn thông tin riêng của thương hiệu, không lặp lại khối quy tắc Semi. Một số quy tắc giọng văn chung không còn nằm trong khối này, đọc ở `BRAND.md`.
+- `BRAND.md`: mục Bố cục ghi thêm thang chữ là lựa chọn của từng sản phẩm.
+- Thêm workflow `semi-update.yml` (build lại mỗi thứ Hai); `brand-pages.yml` kiểm tra thêm mỗi pull request.
+
 ## [4.0.0] - 2026-11-25
 
 ### Breaking (Từ Semi 1.0)
