@@ -73,7 +73,7 @@ Màu chính chỉ cho nút chính của một trang, một hộp thoại hoặc 
 
 ## Bố cục
 
-Mật độ và cỡ chữ không phải của thương hiệu: mỗi sản phẩm tự chọn (dashboard thường gọn, web bán hàng thường thoáng và chữ tương phản), khi tạo app bằng `/semi-new-app`.
+Mật độ, thang chữ và cỡ chữ không phải của thương hiệu: mỗi sản phẩm tự chọn (dashboard thường gọn, web bán hàng thường thoáng và chữ tương phản), khi tạo app bằng `/semi-new-app`.
 
 **Tránh giao diện chung chung** (thứ mọi sản phẩm làm bằng AI đều có):
 
